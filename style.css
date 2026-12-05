@@ -1,0 +1,55 @@
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: Arial;
+    background: #f1f3f5;
+    padding: 20px;
+}
+
+form, .data {
+    background: white;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+h2, h3 { text-align: center; }
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input:not([type="radio"]), select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea { resize: vertical; }
+
+button {
+    padding: 10px;
+    margin-top: 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover { background: #0056b3; }
+
+#message { color: green; text-align: center; }
+
+pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+}
